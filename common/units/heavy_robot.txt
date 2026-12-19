@@ -1,5 +1,6 @@
+# Heavy robots - battlefield anchors: durable, hard to dislodge, bonuses to defence instead of terrain penalties
 sub_units = {
-
+ 
 	heavy_robots = {
 		sprite = robots
 		map_icon_category = armored
@@ -22,13 +23,13 @@ sub_units = {
 		}
 
 		combat_width = 3
-		max_strength = 6
-		max_organisation = 12
-		default_morale = 0.3
+		max_strength = 25
+		max_organisation = 30
+		default_morale = 0.2
 		manpower = 1
 
 		training_time = 45
-		suppression = 2
+		suppression = 4
 		weight = 3
 
 		supply_consumption = 0.31
@@ -37,17 +38,18 @@ sub_units = {
 			heavy_robot_equipment = 18
 		}
 
+		# Terrain: attack is penalised in rough terrain, but defence is not
 		forest = {
 		    attack = -0.1
-			defence = -0.1
 			movement = -0.3
 		}
 		hills = {
-		    attack = -0.20
+		    attack = -0.15
+			defence = 0.05
 		}
 		mountain = 	{
 		    attack = -0.25
-			defence = -0.15
+			defence = 0.05
 		}
 		jungle = {
 		    attack = -0.3
@@ -58,20 +60,20 @@ sub_units = {
 			movement = -0.15
 		}
 		urban = {
-			attack = -0.1
-			defence = -0.1
+			attack = -0.05
+			defence = 0.1
 		}
 		river = { 
-			attack = -0.1 
+			attack = -0.1
 			movement = -0.1
+			defence = 0.05
 		}
 		amphibious = { 
 			attack = -0.6
 		}
-
 		fort = {
-			attack = 0.2
+			attack = 0.1
+			defence = 0.1
 		}
-
 	}
 }
